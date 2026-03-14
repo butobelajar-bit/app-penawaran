@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+    margin: 0;
+}
+
+.select2-container--default .select2-selection--single {
+    background-color: #fff;
+    border: 1px solid #d1d5db !important;
+    border-radius: 0.375rem !important;
+    height: 42px !important;
+    display: flex;
+    align-items: center;
+}
+
+.select2-container--default .select2-selection--single:focus {
+    border-color: #3b82f6 !important;
+    outline: 0;
+    box-shadow: 0 0 0 1px #3b82f6;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+    height: 40px !important;
+    right: 10px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    color: #374151 !important;
+    line-height: normal !important;
+    padding-left: 12px !important;
+    padding-right: 20px !important;
+    width: 100%;
+}
+
+/* Tampilan khusus untuk Select2 yang Disabled */
+.select2-container--default.select2-container--disabled .select2-selection--single {
+    background-color: #e5e7eb !important;
+    cursor: not-allowed !important;
+    border-color: #d1d5db !important;
+}
+
+/* PELINDUNG BENTURAN DESAIN */
+.select2-search__field {
+    outline: none !important;
+}
+
+.select2-results__option {
+    font-size: 0.875rem !important;
+    padding: 8px 12px !important;
+}
+
+.a4-paper {
+    width: 210mm;
+    min-height: 297mm;
+    background: white;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+    margin: 0 auto;
+    padding: 20mm;
+    font-family: 'Arial', sans-serif;
+    color: black;
+    font-size: 11pt;
+    line-height: 1.5;
+    text-align: left;
+    cursor: default;
+}
+
+.a4-paper table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-list th,
+.table-list td {
+    border: 1px solid black;
+    padding: 6px;
+}
+
+.editable-active {
+    border: 2px dashed #ef4444 !important;
+    padding: 4px;
+    background-color: #fee2e2;
+    outline: none;
+    border-radius: 4px;
+    transition: 0.2s;
+    min-height: 24px;
+    display: block;
+}
+
+.editable-active:focus {
+    border-color: #b91c1c !important;
+    background-color: white;
+}
+
+.filter-card {
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 2px solid transparent;
+}
+
+.filter-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.filter-active-lvl1 {
+    border: 2px solid #f97316;
+    background-color: #fff7ed;
+}
+
+.filter-active-lvl2 {
+    border: 2px solid #8b5cf6;
+    background-color: #f5f3ff;
+}
+
+.filter-active-acc {
+    border: 2px solid #22c55e;
+    background-color: #f0fdf4;
+}
+
+.filter-active-semua {
+    border: 2px solid #3b82f6;
+    background-color: #eff6ff;
+}
+
+.filter-active-klas {
+    border: 2px solid #a855f7;
+    background-color: #f3e8ff;
+}
+
+.table-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
